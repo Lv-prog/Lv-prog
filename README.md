@@ -9,7 +9,7 @@ I'm an undergraduate student & indie developer passionate about building desktop
 
 #### **IDEs & Engines**
 
-[![IDE](https://skillicons.dev/icons?i=pycharm,vscode,sublime,tauri,unity,godot)](https://skillicons.dev)
+[![IDE](https://skillicons.dev/icons?i=pycharm,vscode,sublime,unity,godot)](https://skillicons.dev)
 
 #### **Operating Systems**
 
