@@ -22,6 +22,6 @@ I'm an undergraduate student & indie developer passionate about building desktop
 ---
 
 ### 🌐 Find Me Around
-* [![Bilibili](https://img.shields.io/badge/Bilibili-木木夕妍-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/3747590409555770)
+* [![Bilibili](https://img.shields.io/badge/Bilibili-林下夕妍-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/3747590409555770)
 * 💡 **Currently**: Balancing university coursework with open-source side projects & game dev
 * 💬 **Say Hi**: Feel free to open an issue or reach out if you're interested in any of my projects!
